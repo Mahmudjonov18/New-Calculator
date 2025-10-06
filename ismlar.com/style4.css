@@ -1,0 +1,87 @@
+
+        body {
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+        .top-menu-container {
+  /* Konteynerni belgilangan joyga mahkamlash */
+  position: absolute;
+  /* Yoki fixed */
+  top: 20px;
+  /* Yuqoridan pastga tushirish (qiymatni sozlang) */
+  left: 20px;
+  /* Chapdan o'ngga surish (qiymatni sozlang) */
+
+  /* Orqa fon va to'ldirish (padding) */
+  background-color: rgba(0, 0, 0, 0.5);
+  /* Yarim shaffof qora fon */
+  padding: 5px 10px;
+  border-radius: 5px;
+  /* Yumaloq burchaklar */
+}
+
+.top-menu-container {
+  /* ... yuqoridagi stillar ... */
+  display: flex;
+  /* Elementlarni bir qatorga joylashtirish uchun */
+  gap: 15px;
+  /* Elementlar orasidagi bo'shliq */
+}
+
+.menu-item {
+  color: white;
+  /* Matn rangi */
+  text-decoration: none;
+  /* Link ostidagi chiziqni olib tashlash */
+  font-size: 16px;
+  font-weight: bold;
+  transition: color 0.3s;
+  /* Rangi o'zgarganda silliq animatsiya */
+}
+
+/* Kursor ustiga borganida rangi o'zgarishi */
+.menu-item:hover {
+  color: #a3ed34;
+  /* Sariq/Oltin rangga o'zgartirish */
+}
+        .name-list-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .name-item {
+            display: inline-block;
+            margin: 8px;
+            padding: 10px 15px;
+            background-color: #e0f7fa;
+            color: #007bff;
+            border-radius: 20px;
+            cursor: pointer; /* Ism ustiga borganda kursor o'zgarishi */
+            transition: background-color 0.3s, transform 0.2s;
+            font-weight: bold;
+            text-align: center;
+        }
+        .name-item:hover {
+            background-color: #b3e5fc;
+            transform: translateY(-2px); /* Kichik effekt */
+        }
+        /* Ma'no ko'rinadigan joy */
+        #meaning-output {
+            margin-top: 30px;
+            padding: 15px;
+            border: 1px solid #007bff;
+            background-color: #f0f8ff;
+            border-radius: 8px;
+            font-size: 1.1em;
+            color: #333;
+            min-height: 50px;
+            text-align: center;
+        }
+        #meaning-output strong {
+            color: #007bff;
+        }

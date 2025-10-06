@@ -1,0 +1,46 @@
+
+body{
+background-color: rgb(243, 236, 226);
+}
+
+.top-menu-container {
+  /* Konteynerni belgilangan joyga mahkamlash */
+  position: absolute;
+  /* Yoki fixed */
+  top: 20px;
+  /* Yuqoridan pastga tushirish (qiymatni sozlang) */
+  left: 20px;
+  /* Chapdan o'ngga surish (qiymatni sozlang) */
+
+  /* Orqa fon va to'ldirish (padding) */
+  background-color: rgba(0, 0, 0, 0.5);
+  /* Yarim shaffof qora fon */
+  padding: 5px 10px;
+  border-radius: 5px;
+  /* Yumaloq burchaklar */
+}
+
+.top-menu-container {
+  /* ... yuqoridagi stillar ... */
+  display: flex;
+  /* Elementlarni bir qatorga joylashtirish uchun   */
+  gap: 15px;
+  /* Elementlar orasidagi bo'shliq */
+}
+
+.menu-item {
+  color: white;
+  /* Matn rangi */
+  text-decoration: none;
+  /* Link ostidagi chiziqni olib tashlash */
+  font-size: 16px;
+  font-weight: bold;
+  transition: color 0.3s;
+  /* Rangi o'zgarganda silliq animatsiya */
+}
+
+/* Kursor ustiga borganida rangi o'zgarishi */
+.menu-item:hover {
+  color: #a3ed34;
+  /* Sariq/Oltin rangga o'zgartirish */
+}

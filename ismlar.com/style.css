@@ -1,0 +1,96 @@
+body {
+  font-family: Arial, sans-serif;
+  background-image: url(1574517357_ismlar-manosi.png);
+  background-size: cover;
+  /* butun ekran bo‘ylab yoyiladi */
+  background-repeat: no-repeat;
+  /* takrorlanmaydi */
+  background-attachment: fixed;
+  /* scroll qilinganda joyida turadi */
+  background-position: center;
+  /* markazda turadi */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  margin-top: -190px;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 300px;
+}
+
+.top-menu-container {
+  /* Konteynerni belgilangan joyga mahkamlash */
+  position: absolute;
+  /* Yoki fixed */
+  top: 20px;
+  /* Yuqoridan pastga tushirish (qiymatni sozlang) */
+  left: 20px;
+  /* Chapdan o'ngga surish (qiymatni sozlang) */
+
+  /* Orqa fon va to'ldirish (padding) */
+  background-color: rgba(0, 0, 0, 0.5);
+  /* Yarim shaffof qora fon */
+  padding: 5px 10px;
+  border-radius: 5px;
+  /* Yumaloq burchaklar */
+}
+
+.top-menu-container {
+  /* ... yuqoridagi stillar ... */
+  display: flex;
+  /* Elementlarni bir qatorga joylashtirish uchun */
+  gap: 15px;
+  /* Elementlar orasidagi bo'shliq */
+}
+
+.menu-item {
+  color: white;
+  /* Matn rangi */
+  text-decoration: none;
+  /* Link ostidagi chiziqni olib tashlash */
+  font-size: 16px;
+  font-weight: bold;
+  transition: color 0.3s;
+  /* Rangi o'zgarganda silliq animatsiya */
+}
+
+/* Kursor ustiga borganida rangi o'zgarishi */
+.menu-item:hover {
+  color: #a3ed34;
+  /* Sariq/Oltin rangga o'zgartirish */
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+button {
+  background: #007BFF;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+#natija {
+  margin-top: 20px;
+  font-size: 16px;
+  
+}
